@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>UPSC Preparation Dashboard</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <h1>UPSC Preparation Dashboard</h1>
+  <p>Organise • Revise • Succeed</p>
+</header>
+
+<nav>
+  <a href="syllabus.html">Syllabus</a>
+  <a href="prelims.html">Prelims</a>
+  <a href="gs1.html">GS 1</a>
+  <a href="gs2.html">GS 2</a>
+  <a href="gs3.html">GS 3</a>
+  <a href="gs4.html">GS 4</a>
+  <a href="optional.html">Optional</a>
+  <a href="mcq.html">MCQ Practice</a>
+</nav>
+
+<section class="quote">
+  “Success is the sum of small efforts repeated day in and day out.”
+</section>
+
+</body>
+</html>
